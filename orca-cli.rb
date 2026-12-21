@@ -5,20 +5,20 @@
 class OrcaCli < Formula
   desc ""
   homepage ""
-  version "1.150.0"
+  version "1.151.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/orcasecurity/orca-cli/releases/download/1.150.0/orca-cli_1.150.0_darwin_arm64.tar.gz"
-      sha256 "5a1d98686dff2d25f742afc13a60ff89f32ff1307bb6ace78ab6d7102ac9ae75"
+      url "https://github.com/orcasecurity/orca-cli/releases/download/1.151.0/orca-cli_1.151.0_darwin_arm64.tar.gz"
+      sha256 "9900a51e7e20963c236e35b4087b2cda4368e52686b018a1a5af40d843a30761"
 
       def install
         bin.install "orca-cli"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/orcasecurity/orca-cli/releases/download/1.150.0/orca-cli_1.150.0_darwin_amd64.tar.gz"
-      sha256 "a2fcce9618f47a5872569a595196dcdcd27a40d1ac9bb95ae1cc1dbfff6a0c7f"
+      url "https://github.com/orcasecurity/orca-cli/releases/download/1.151.0/orca-cli_1.151.0_darwin_amd64.tar.gz"
+      sha256 "b76c24ecec8ded74e60d59a385fb2dd542a7ad45fca57b00b73423766e711c11"
 
       def install
         bin.install "orca-cli"
@@ -28,16 +28,16 @@ class OrcaCli < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/orcasecurity/orca-cli/releases/download/1.150.0/orca-cli_1.150.0_linux_arm64.tar.gz"
-      sha256 "fa217cf64bef88e5dc396e876a27fb0f821659dff4f156183fe60ecdbd849a83"
+      url "https://github.com/orcasecurity/orca-cli/releases/download/1.151.0/orca-cli_1.151.0_linux_arm64.tar.gz"
+      sha256 "0d723e9da5dc1b3a84146be2b01b76044bf0c1a491bc672408d5c9f4b5c03183"
 
       def install
         bin.install "orca-cli"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/orcasecurity/orca-cli/releases/download/1.150.0/orca-cli_1.150.0_linux_amd64.tar.gz"
-      sha256 "1f7b8b676e0e0f55906381a8d501ab35089d85d86cf5cc9c58fa0b077a49024e"
+      url "https://github.com/orcasecurity/orca-cli/releases/download/1.151.0/orca-cli_1.151.0_linux_amd64.tar.gz"
+      sha256 "6e1dae966cc21c8cc4119e2dcb7ac8ba9fffb0926b14fead6301f1cec7df92b7"
 
       def install
         bin.install "orca-cli"
